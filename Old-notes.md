@@ -1,6 +1,6 @@
 Some old notes from when I was trying to add Luivatra's ETH/USD pool to EW.
-Was basically try to find active oracles (by looking for their tokens).
-Decides to keep this for after EW v2 in the end.
+Was basically trying to find active oracles (by looking for their tokens).
+Decided to keep this for after EW v2 in the end.
 
 ---
 
